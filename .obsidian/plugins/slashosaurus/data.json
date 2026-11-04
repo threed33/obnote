@@ -1,0 +1,10 @@
+{
+  "triggerChar": "/",
+  "dateFormat": "YYYY-MM-DD",
+  "snippets": [],
+  "recent": [
+    "codeblock",
+    "divider",
+    "callout-bug"
+  ]
+}
