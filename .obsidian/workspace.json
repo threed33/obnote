@@ -4,24 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "99b7b2043080eb33",
+        "id": "593211288800705d",
         "type": "tabs",
         "children": [
           {
-            "id": "baa3c2c7cbbc9e73",
+            "id": "746df39b49761ea0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "课/恶意代码实验报告.md",
+                "file": "车联网安全/实习面试复习：知识梳理与模拟题.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "恶意代码实验报告"
+              "title": "实习面试复习：知识梳理与模拟题"
+            }
+          },
+          {
+            "id": "192f949711f9eeb6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "车联网安全/简历.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "简历"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -40,7 +55,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byModifiedTime",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -69,9 +84,11 @@
           {
             "id": "bed90b284e639523",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "notebook-navigator",
               "state": {},
+              "pinned": true,
               "icon": "notebook-navigator",
               "title": "Notebook Navigator"
             }
@@ -89,11 +106,12 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
-    "width": 264.16668701171875
+    "width": 231.5
   },
   "right": {
     "id": "68074f031b146214",
@@ -109,7 +127,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "git使用技巧/创建git仓库并推送到github.md",
+                "file": "车联网安全/简历.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -121,9 +139,11 @@
           {
             "id": "7bd15445dd23eee1",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "git-view",
               "state": {},
+              "pinned": true,
               "icon": "git-pull-request",
               "title": "Source Control"
             }
@@ -189,6 +209,16 @@
               "icon": "links-going-out",
               "title": "出链"
             }
+          },
+          {
+            "id": "f0e26a6851f79246",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
           }
         ],
         "currentTab": 1
@@ -216,39 +246,51 @@
       "obsidian-importer:导入笔记": false
     }
   },
-  "active": "baa3c2c7cbbc9e73",
+  "active": "7bd15445dd23eee1",
   "lastOpenFiles": [
-    "attachments/Pasted image 20261029112016.png",
-    "attachments/Pasted image 20261029111428.png",
-    "attachments/Pasted image 20261029110643.png",
-    "attachments/Pasted image 20261029110455.png",
-    "attachments/Pasted image 20261029110214.png",
-    "attachments/Pasted image 20261029110100.png",
-    "attachments/Pasted image 20261029105045.png",
-    "attachments/Pasted image 20261029104853.png",
-    "attachments/Pasted image 20261029104747.png",
-    "lua/y分钟学会lua.md",
-    "课/恶意代码实验报告.md",
-    "课",
+    "Linux/杂记/pacman使用技巧.md",
+    "车联网安全/简历.md",
+    "Linux/杂记/用户相关.md",
     "nvim/基本配置及使用技巧.md",
-    "lua",
-    "git使用技巧/创建git仓库并推送到github.md",
-    "attachments/Pasted image 20261028161811.png",
-    "attachments/1793173841943_image.png",
-    "attachments",
-    "nvim",
-    "git使用技巧",
+    "Linux/Linux.md",
+    "Linux/杂记",
     "Linux/收集/Linux入门学习笔记.md",
+    "车联网安全/CAN协议基础.md",
+    "attachments/Pasted image 20261108211743.png",
+    "attachments/Pasted image 20261108211722.png",
+    "attachments/Pasted image 20261108211202.png",
+    "attachments/Pasted image 20261108210950.png",
+    "attachments/Pasted image 20261108210926.png",
+    "attachments/Pasted image 20261108210433.png",
+    "attachments/Pasted image 20261108210419.png",
+    "attachments/Pasted image 20261108210029.png",
+    "车联网安全/实习面试复习：知识梳理与模拟题.md",
+    "attachments/Pasted image 20261108140714.png",
+    "attachments/Pasted image 20261108140525.png",
+    "车联网安全/资料.md",
+    "车联网安全/汽车网络安全测试实习准备计划（v2）.md",
+    "车联网安全/培训/11.6.md",
+    "attachments/~$广电计量_CAN协议.pptx",
+    "attachments/广电计量_CAN协议.pptx",
+    "attachments/CAN刷写流程 1.pptx",
+    "attachments/GB+44495-2024 (1).pdf",
+    "attachments/14229翻译 1.pdf",
+    "attachments/AutosarNM课件.pptx",
+    "attachments/14229翻译.pdf",
+    "attachments/CAN刷写流程.pptx",
+    "车联网安全/汽车网络安全测试学习计划.md",
+    "车联网安全/lin总线.md",
+    "车联网安全/培训",
+    "attachments/LIN总线介绍.md",
+    "leetcode/26-10-29.md",
+    "课/恶意代码实验报告.md",
+    "lua/y分钟学会lua.md",
+    "git使用技巧/创建git仓库并推送到github.md",
     "ctf/awd/AWD流程.md",
     "红队/7_20 dk与dc渗透测试流程.md",
     "蓝队/护网行动蓝队培训讲义.md",
     "ctf/强网杯网鼎杯/强网杯-网鼎杯 赛道划分与题目归档.md",
-    "ctf/awd",
     "红队/未命名.md",
-    "蓝队",
-    "欢迎.md",
-    "红队",
-    "ctf/强网杯网鼎杯",
-    "ctf"
+    "欢迎.md"
   ]
 }

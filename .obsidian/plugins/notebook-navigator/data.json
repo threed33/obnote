@@ -5,7 +5,9 @@
       "name": "默认",
       "fileVisibility": "supported",
       "propertyKeys": [],
-      "hiddenFolders": [],
+      "hiddenFolders": [
+        "/attachments"
+      ],
       "descendantExcludedFolders": [],
       "hiddenTags": [],
       "hiddenFileNames": [],
@@ -13,7 +15,16 @@
       "hiddenFileProperties": [],
       "navigationBanner": null,
       "periodicNotesFolder": "",
-      "shortcuts": [],
+      "shortcuts": [
+        {
+          "type": "note",
+          "path": "车联网安全/汽车网络安全测试实习准备计划（v2）.md"
+        },
+        {
+          "type": "note",
+          "path": "车联网安全/实习面试复习：知识梳理与模拟题.md"
+        }
+      ],
       "navRainbow": {
         "mode": "none",
         "balanceHueLuminance": true,
@@ -514,7 +525,18 @@
     ]
   },
   "customVaultName": "",
-  "pinnedNotes": {},
+  "pinnedNotes": {
+    "车联网安全/汽车网络安全测试实习准备计划（v2）.md": {
+      "folder": true,
+      "tag": false,
+      "property": false
+    },
+    "车联网安全/实习面试复习：知识梳理与模拟题.md": {
+      "folder": true,
+      "tag": false,
+      "property": false
+    }
+  },
   "fileIcons": {},
   "fileColors": {},
   "fileBackgroundColors": {},
@@ -550,6 +572,13 @@
       "previewRows": 0,
       "showTags": false,
       "showProperties": false
+    },
+    "车联网安全": {
+      "mode": "compact",
+      "previewRows": 1
+    },
+    "车联网安全/培训": {
+      "mode": "compact"
     }
   },
   "tagIcons": {},

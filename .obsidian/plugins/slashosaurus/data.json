@@ -4,7 +4,9 @@
   "snippets": [],
   "recent": [
     "codeblock",
-    "divider",
-    "callout-bug"
+    "quote",
+    "numbered-list",
+    "callout-bug",
+    "divider"
   ]
 }

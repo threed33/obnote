@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "common": {
+    "language": "zh-CN",
+    "defaultZoomPercent": 100,
+    "largeFileWarningMb": 25
+  },
+  "docx": {
+    "defaultFitWidth": false,
+    "showOutlineByDefault": true,
+    "enableImagePreview": true
+  },
+  "pptx": {
+    "defaultFitWindow": true,
+    "showNavigationByDefault": true,
+    "showNotesByDefault": false
+  },
+  "xlsx": {
+    "defaultFitWidth": true
+  },
+  "readingStates": [
+    {
+      "path": "attachments/广电计量_CAN协议.pptx",
+      "mtime": 1793619522210,
+      "format": "pptx",
+      "lastAccessed": 12,
+      "position": {
+        "scrollLeft": 0,
+        "scrollTop": 0,
+        "page": 1
+      },
+      "zoom": {
+        "scale": 1,
+        "fit": true
+      },
+      "navigation": {
+        "panelVisible": true,
+        "collapsedIds": [],
+        "notesVisible": false
+      }
+    },
+    {
+      "path": "attachments/LIN总线介绍.pptx",
+      "mtime": 1793619522193,
+      "format": "pptx",
+      "lastAccessed": 43,
+      "position": {
+        "scrollLeft": 0,
+        "scrollTop": 0,
+        "page": 3
+      },
+      "zoom": {
+        "scale": 0.5,
+        "fit": true
+      },
+      "navigation": {
+        "panelVisible": true,
+        "collapsedIds": [],
+        "notesVisible": false
+      }
+    }
+  ]
+}
