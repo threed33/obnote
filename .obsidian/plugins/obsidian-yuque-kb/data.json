@@ -1,0 +1,37 @@
+{
+  "knowledgeBases": [
+    {
+      "id": "kb-mx031t7u-rigvyt",
+      "rootPath": "车联网安全",
+      "shelfOrder": 0
+    },
+    {
+      "id": "kb-mx033o2t-4nl2jm",
+      "rootPath": "Linux",
+      "shelfOrder": 1
+    },
+    {
+      "id": "kb-mx040w0s-9ygzka",
+      "rootPath": "语雀网安",
+      "shelfOrder": 2,
+      "pinned": true
+    }
+  ],
+  "activeKBId": "kb-mx033o2t-4nl2jm",
+  "ignoredFolders": [
+    "assets",
+    "attachments",
+    "_assets",
+    ".obsidian",
+    ".trash"
+  ],
+  "autoDemoteEmptyParent": true,
+  "autoRevealActiveFile": true,
+  "hideMetaFileInExplorer": true,
+  "hideAssetsInExplorer": true,
+  "autoArchivePastedImages": true,
+  "showBreadcrumbBar": false,
+  "showPrevNextFooter": false,
+  "metaFileName": "_kb.json",
+  "newFilePosition": "end"
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "kb-mx040w0s-9ygzka",
+  "title": "语雀网安",
+  "description": "",
+  "icon": "book-open",
+  "cover": "gradient-emerald",
+  "createdAt": 1795791631675,
+  "updatedAt": 1795852187166,
+  "orderMap": {
+    "": [
+      "ctf",
+      "挖洞",
+      "OWASP",
+      "AWD",
+      "靶场",
+      "SQL",
+      "前端语言",
+      "护网行动蓝队培训讲义"
+    ],
+    "ctf/天融信ctf考核": [
+      "Topsecctf"
+    ],
+    "ctf": [
+      "强网杯",
+      "网鼎杯",
+      "天融信ctf考核"
+    ],
+    "挖洞/src/漏洞盒子": [
+      "朴朴",
+      "汇通达"
+    ],
+    "挖洞/src/补天": [
+      "杭州诗陆云测试",
+      "浙江树人学院",
+      "上海体育大学",
+      "泰山科技学院",
+      "河南财政金融学院",
+      "东北师范大学",
+      "内蒙古民族大学"
+    ],
+    "挖洞/src": [
+      "漏洞盒子",
+      "补天"
+    ],
+    "挖洞": [
+      "src"
+    ],
+    "OWASP": [
+      "xss",
+      "ssrf,redis,反弹shell",
+      "越权,命令执行",
+      "sql注入,文件包含,上传,下载",
+      "csrf，sql"
+    ],
+    "AWD": [
+      "AWD课件"
+    ],
+    "靶场/vulnhub靶场/dk靶场及知识": [
+      "7-20 dk与dc渗透测试流程"
+    ],
+    "靶场/vulnhub靶场": [
+      "Raven2",
+      "DC9靶场",
+      "covfefe",
+      "jangow靶场",
+      "dbtb",
+      "info靶场下",
+      "information靶场",
+      "tomato靶场",
+      "DC4靶场",
+      "dk靶场及知识"
+    ],
+    "靶场/awd靶场": [
+      "学生简历系统漏洞讲解",
+      "自由攻击环节",
+      "防守加固",
+      "后门",
+      "AWD",
+      "攻击思路",
+      "模板2",
+      "web2模板1漏洞",
+      "simpcms漏洞讲解",
+      "企业网站管理系统beescms漏洞讲解"
+    ],
+    "靶场": [
+      "vulnhub靶场",
+      "awd靶场"
+    ],
+    "SQL": [
+      "Mysql漏洞利用与提权",
+      "sqlmap",
+      "Sql知识"
+    ],
+    "前端语言": [
+      "前端三件套以及php",
+      "php危险函数"
+    ]
+  },
+  "nodeMeta": {
+    "ctf/天融信ctf考核": {
+      "isGroup": true
+    },
+    "挖洞": {
+      "isGroup": true
+    },
+    "OWASP": {
+      "isGroup": true
+    },
+    "AWD": {
+      "isGroup": true
+    },
+    "靶场": {
+      "isGroup": true
+    },
+    "靶场/vulnhub靶场": {
+      "isGroup": true
+    },
+    "靶场/awd靶场": {
+      "isGroup": true
+    },
+    "SQL": {
+      "isGroup": true
+    },
+    "前端语言": {
+      "isGroup": true
+    }
+  }
+}

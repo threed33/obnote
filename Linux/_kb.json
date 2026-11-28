@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "kb-mx033o2t-4nl2jm",
+  "title": "Linux",
+  "description": "",
+  "icon": "book-open",
+  "cover": "gradient-emerald",
+  "createdAt": 1795850637223,
+  "updatedAt": 1795850637223,
+  "orderMap": {
+    "": []
+  },
+  "nodeMeta": {}
+}

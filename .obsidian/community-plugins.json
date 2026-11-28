@@ -3,7 +3,6 @@
   "editing-toolbar",
   "obsidian-excalidraw-plugin",
   "obsidian-git",
-  "notebook-navigator",
   "omnisearch",
   "slashosaurus",
   "obsidian-style-settings",
@@ -12,5 +11,7 @@
   "codeblock-customizer",
   "OA-file-hider",
   "word-reader",
-  "typewriter-mode"
+  "typewriter-mode",
+  "obsidian-yuque-kb",
+  "obsidian42-brat"
 ]

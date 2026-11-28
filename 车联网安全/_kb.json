@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "kb-mx031t7u-rigvyt",
+  "title": "车联网安全",
+  "description": "",
+  "icon": "book-open",
+  "cover": "gradient-emerald",
+  "createdAt": 1795850550571,
+  "updatedAt": 1795850564762,
+  "orderMap": {
+    "": [
+      "简历",
+      "培训",
+      "汽车网络安全测试实习准备计划（v2）",
+      "汽车网络安全测试学习计划",
+      "资料",
+      "最棘手的漏洞",
+      "CAN协议基础",
+      "实习面试复习：知识梳理与模拟题",
+      "canoe学习",
+      "canoe与canalyzer",
+      "lin总线",
+      "nmap"
+    ],
+    "培训": [
+      "11.6"
+    ]
+  },
+  "nodeMeta": {}
+}

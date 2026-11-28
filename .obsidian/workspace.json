@@ -4,39 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "593211288800705d",
+        "id": "f0cd6144f5b3e733",
         "type": "tabs",
         "children": [
           {
-            "id": "746df39b49761ea0",
+            "id": "f40c20eadc6791c1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "车联网安全/实习面试复习：知识梳理与模拟题.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "实习面试复习：知识梳理与模拟题"
-            }
-          },
-          {
-            "id": "192f949711f9eeb6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "车联网安全/简历.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "简历"
+              "title": "新标签页"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -82,18 +63,6 @@
             }
           },
           {
-            "id": "bed90b284e639523",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "notebook-navigator",
-              "state": {},
-              "pinned": true,
-              "icon": "notebook-navigator",
-              "title": "Notebook Navigator"
-            }
-          },
-          {
             "id": "862234243c65e6fe",
             "type": "leaf",
             "state": {
@@ -105,13 +74,23 @@
               "icon": "lucide-bookmark",
               "title": "书签"
             }
+          },
+          {
+            "id": "3b7a90b89350df56",
+            "type": "leaf",
+            "state": {
+              "type": "yuque-kb-sidebar",
+              "state": {},
+              "icon": "book-open",
+              "title": "语雀知识库"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 231.5
+    "width": 280.16668701171875
   },
   "right": {
     "id": "68074f031b146214",
@@ -127,7 +106,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "车联网安全/简历.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -235,62 +213,65 @@
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "markdown-importer:打开 Markdown 格式转换器": false,
       "workspaces:管理工作区布局": false,
       "bases:新建数据库": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian-excalidraw-plugin:新建绘图文件": false,
       "obsidian-git:Open Git source control": false,
-      "notebook-navigator:Notebook Navigator": false,
       "omnisearch:Omnisearch": false,
-      "obsidian-importer:导入笔记": false
+      "obsidian-importer:导入笔记": false,
+      "obsidian-yuque-kb:打开语雀知识库侧边栏": false,
+      "obsidian-yuque-kb:打开知识库书架": false,
+      "obsidian42-brat:BRAT": false
     }
   },
   "active": "7bd15445dd23eee1",
   "lastOpenFiles": [
-    "Linux/杂记/pacman使用技巧.md",
-    "车联网安全/简历.md",
-    "Linux/杂记/用户相关.md",
-    "nvim/基本配置及使用技巧.md",
-    "Linux/Linux.md",
-    "Linux/杂记",
-    "Linux/收集/Linux入门学习笔记.md",
-    "车联网安全/CAN协议基础.md",
-    "attachments/Pasted image 20261108211743.png",
-    "attachments/Pasted image 20261108211722.png",
-    "attachments/Pasted image 20261108211202.png",
-    "attachments/Pasted image 20261108210950.png",
-    "attachments/Pasted image 20261108210926.png",
-    "attachments/Pasted image 20261108210433.png",
-    "attachments/Pasted image 20261108210419.png",
-    "attachments/Pasted image 20261108210029.png",
-    "车联网安全/实习面试复习：知识梳理与模拟题.md",
-    "attachments/Pasted image 20261108140714.png",
-    "attachments/Pasted image 20261108140525.png",
-    "车联网安全/资料.md",
-    "车联网安全/汽车网络安全测试实习准备计划（v2）.md",
-    "车联网安全/培训/11.6.md",
-    "attachments/~$广电计量_CAN协议.pptx",
-    "attachments/广电计量_CAN协议.pptx",
-    "attachments/CAN刷写流程 1.pptx",
-    "attachments/GB+44495-2024 (1).pdf",
-    "attachments/14229翻译 1.pdf",
-    "attachments/AutosarNM课件.pptx",
-    "attachments/14229翻译.pdf",
-    "attachments/CAN刷写流程.pptx",
-    "车联网安全/汽车网络安全测试学习计划.md",
-    "车联网安全/lin总线.md",
-    "车联网安全/培训",
-    "attachments/LIN总线介绍.md",
-    "leetcode/26-10-29.md",
+    "Linux/nvim/基本配置及使用技巧.md",
+    "winpf视频.md",
+    "Linux/git使用技巧/创建git仓库并推送到github.md",
     "课/恶意代码实验报告.md",
-    "lua/y分钟学会lua.md",
-    "git使用技巧/创建git仓库并推送到github.md",
-    "ctf/awd/AWD流程.md",
-    "红队/7_20 dk与dc渗透测试流程.md",
-    "蓝队/护网行动蓝队培训讲义.md",
-    "ctf/强网杯网鼎杯/强网杯-网鼎杯 赛道划分与题目归档.md",
-    "红队/未命名.md",
-    "欢迎.md"
+    "Linux/Linux.md",
+    "leetcode/26-10-29.md",
+    "语雀网安/ctf/强网杯.md",
+    "vps.md",
+    "语雀网安/挖洞/src/漏洞盒子/漏洞盒子.md",
+    "语雀网安/挖洞/src/补天/补天.md",
+    "语雀网安/挖洞/src/src.md",
+    "Linux/收集/Linux入门学习笔记.md",
+    "语雀网安/靶场/vulnhub靶场/tomato靶场.md",
+    "语雀网安/靶场/vulnhub靶场/Raven2.md",
+    "语雀网安/靶场/vulnhub靶场/jangow靶场.md",
+    "语雀网安/靶场/vulnhub靶场/info靶场下.md",
+    "语雀网安/靶场/vulnhub靶场/information靶场.md",
+    "语雀网安/靶场/vulnhub靶场/dk靶场及知识.md",
+    "语雀网安/靶场/vulnhub靶场/DC9靶场.md",
+    "语雀网安/靶场/vulnhub靶场/DC4靶场.md",
+    "语雀网安/靶场/vulnhub靶场/dbtb.md",
+    "语雀网安/靶场/vulnhub靶场/covfefe.md",
+    "语雀网安/靶场/vulnhub靶场/7-20 dk与dc渗透测试流程.md",
+    "语雀网安/靶场/vulnhub靶场",
+    "语雀网安/靶场/awd靶场/防守加固.md",
+    "语雀网安/靶场/awd靶场/自由攻击环节.md",
+    "语雀网安/靶场/awd靶场/模板2.md",
+    "语雀网安/靶场/awd靶场",
+    "语雀网安/靶场",
+    "语雀网安/挖洞/src/补天",
+    "语雀网安/挖洞/src/漏洞盒子",
+    "语雀网安/挖洞/src",
+    "语雀网安/挖洞",
+    "语雀网安/前端语言",
+    "语雀网安/_kb.json",
+    "语雀网安/SQL",
+    "语雀网安/assets/1785056867559-dea5e9c5-8788-4487-956-80c77e2a.png",
+    "语雀网安/assets/1785056867437-48c0ecfb-4426-4f2c-9de-40e79eb2.png",
+    "语雀网安/assets/1785056867366-3a4e35bb-8f53-400c-94c-bcbabb5a.png",
+    "语雀网安/assets/1785056867227-5202590f-0762-46e5-957-b1eeea53.png",
+    "语雀网安/assets/1785056867135-d93b4e43-169e-49db-984-59654dce.png",
+    "语雀网安/assets/1785056867028-e4841a71-6f84-42ce-8e5-ef3a0f1a.png",
+    "语雀网安/assets/1785056866899-934f5432-58be-42f8-af4-dae1c20a.png",
+    "语雀网安/assets/1785056866823-833630cb-3100-457b-a11-41d42349.png",
+    "语雀网安/assets/1785056866756-8fb26ad6-2348-4733-946-a4a30202.png",
+    "语雀网安/assets/1785056866609-1c8e8315-99b4-4434-a47-6569746a.png"
   ]
 }

@@ -18,10 +18,6 @@
       "shortcuts": [
         {
           "type": "note",
-          "path": "车联网安全/汽车网络安全测试实习准备计划（v2）.md"
-        },
-        {
-          "type": "note",
           "path": "车联网安全/实习面试复习：知识梳理与模拟题.md"
         }
       ],
@@ -261,6 +257,7 @@
   "frontmatterColorField": "color",
   "frontmatterBackgroundField": "background",
   "frontmatterNameField": "",
+  "frontmatterNameFormat": "{{name}}",
   "frontmatterCreatedField": "",
   "frontmatterModifiedField": "",
   "frontmatterDateFormat": "",
@@ -525,18 +522,7 @@
     ]
   },
   "customVaultName": "",
-  "pinnedNotes": {
-    "车联网安全/汽车网络安全测试实习准备计划（v2）.md": {
-      "folder": true,
-      "tag": false,
-      "property": false
-    },
-    "车联网安全/实习面试复习：知识梳理与模拟题.md": {
-      "folder": true,
-      "tag": false,
-      "property": false
-    }
-  },
+  "pinnedNotes": {},
   "fileIcons": {},
   "fileColors": {},
   "fileBackgroundColors": {},
@@ -575,7 +561,8 @@
     },
     "车联网安全": {
       "mode": "compact",
-      "previewRows": 1
+      "previewRows": 1,
+      "groupBy": "folder"
     },
     "车联网安全/培训": {
       "mode": "compact"
@@ -620,7 +607,7 @@
     "#404040",
     "#404040"
   ],
-  "lastShownVersion": "3.5.0",
+  "lastShownVersion": "3.5.1",
   "rootTagOrder": [],
   "rootPropertyOrder": []
 }
